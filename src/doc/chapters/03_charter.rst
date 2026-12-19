@@ -102,7 +102,7 @@ Programme of work and deliverables
 Milestones
 ----------
 
-The milestones are those of the proposed timetable (:ref:`section-timetable`).
+The milestones are those of the :ref:`proposed timetable <section-timetable>`.
 
 Coordination, dependencies and liaisons
 ---------------------------------------

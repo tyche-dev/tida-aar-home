@@ -55,7 +55,7 @@ preference, it is text A, because both charters place the work outside their sco
 it the strongest candidate for a new group. Text B.1 or B.2 serves the same requirements if the group concerned
 agrees.
 
-The WG2 co-chairs and the WG8 proponents have not been consulted. :ref:`chapter-amendments` is offered to them as
+The WG2 co-chairs and the WG8 proponents have not been consulted. :ref:`Annex B <chapter-amendments>` is offered to them as
 wording they can accept, change or decline.
 
 This contribution is submitted by the editor of FG-TIDA-INCUBATION-002. Its co-authors and the originating proposer

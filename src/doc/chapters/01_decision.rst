@@ -52,5 +52,5 @@ FG-TIDA/themes#1 go, by adopting 1 of 3 texts:
 
 Text A follows what Paris did for WG8, which it created provisionally with a charter to follow. Under texts B.1 and
 B.2 the receiving group decides for itself whether to adopt the work and how to word its own charter;
-:ref:`chapter-amendments` only suggests wording. :ref:`chapter-charter` is a starting draft for the charter that
+:ref:`Annex B <chapter-amendments>` only suggests wording. :ref:`Annex A <chapter-charter>` is a starting draft for the charter that
 text A asks for.

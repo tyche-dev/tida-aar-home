@@ -30,8 +30,8 @@ agent has acted. The Dispatch Committee found it the largest topic without a cha
 charter proposed for WG8 both place it outside their scope and name it in their coordination tables. This
 contribution asks the second meeting to decide where the work goes and offers 3 draft decision texts: a new group
 created provisionally, or the work sent to WG8 or to WG2, where the receiving group decides whether to take it. A
-starting draft of a charter (:ref:`chapter-charter`) and wording suggested to the receiving group
-(:ref:`chapter-amendments`) are attached. In all 3, FG-TIDA-INCUBATION-002 (AAR-REQ) is the base text.
+starting draft of a charter (:ref:`Annex A <chapter-charter>`) and wording suggested to the receiving group
+(:ref:`Annex B <chapter-amendments>`) are attached. In all 3, FG-TIDA-INCUBATION-002 (AAR-REQ) is the base text.
 
 History
 -------
@@ -114,7 +114,7 @@ Note
 
 This document is a contribution to the second FG-TIDA meeting (Geneva, 26–27 January 2027). It proposes how to take
 a decision on the structure of the Focus Group; it adds no requirement text. It is not adopted Focus Group text. The
-passages it quotes are listed with their sources in :ref:`chapter-references`.
+passages it quotes are listed with their sources in the :ref:`references <chapter-references>`.
 
 .. Intellectual Property Rights — section commented out. To restore it, remove the
    leading ".." and the indentation below, and re-add a ".. raw:: latex" block with
