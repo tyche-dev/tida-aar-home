@@ -67,7 +67,7 @@ Authors
       - Contact
     * - Anton Sokolov
       - Tyche Institute MTÜ, Estonia
-      - anton.sokolov@tyche.institute; GitHub @tyche-dev
+      - GitHub @tyche-dev
 
 The author is the editor of FG-TIDA-INCUBATION-002. Its co-authors and the originating proposer of FG-TIDA/themes#1
 are invited to co-sign this proposal; names are added only with each person's agreement.
