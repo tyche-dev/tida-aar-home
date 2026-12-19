@@ -1,6 +1,6 @@
 # AAR-HOME: A Home for Records and Accountability After an Agent Has Acted
 
-**Proposal for the decision left open in Paris, with a draft charter. Draft 0.1**, a contribution to the second
+**Proposal for the decision left open in Paris, with a draft charter. Draft 0.2**, a contribution to the second
 FG-TIDA meeting (Geneva, 26–27 January 2027). It is not adopted Focus Group text.
 
 📄 **[Web page](https://tyche-dev.github.io/tida-aar-home/)** ·
@@ -13,8 +13,9 @@ WG8 or to WG2, where the receiving group decides whether to take it. In all 3,
 [FG-TIDA-INCUBATION-002](https://tida-datatracker.org/doc/fg-tida-contribution-8/) (AAR-REQ,
 [text](https://tyche-dev.github.io/tida-aar-req/)) is the base text.
 
-Author: Anton Sokolov, Tyche Institute MTÜ, editor of FG-TIDA-INCUBATION-002. Its co-authors and the originating
-proposer of FG-TIDA/themes#1 are invited to co-sign; names are added only with each person's agreement.
+Author: Anton Sokolov, Tyche Institute MTÜ, editor of FG-TIDA-INCUBATION-002. Co-signer: Xinghua Zhao, Independent
+expert, a co-author of that item. Its other co-authors and the originating proposer of FG-TIDA/themes#1 are invited to
+co-sign; names are added only with each person's agreement.
 
 Comments and proposed changes are welcome as issues or pull requests; see [CONTRIBUTING.md](CONTRIBUTING.md).
 

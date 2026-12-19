@@ -50,6 +50,11 @@ History
       - —
       - TIDA
       - Incubation (proposed)
+    * - 0.2
+      - Co-signer added; the preference for text A marked as the editor's own
+      - —
+      - TIDA
+      - Incubation (proposed)
 
 To access this Document as a PDF, open the published documentation site in your web
 browser and click the PDF download link, or navigate directly to
@@ -68,9 +73,13 @@ Authors
     * - Anton Sokolov
       - Tyche Institute MTÜ, Estonia
       - GitHub @tyche-dev
+    * - Xinghua Zhao (co-signer)
+      - Independent expert
+      - GitHub @zhaoxinghua09-cell
 
-The author is the editor of FG-TIDA-INCUBATION-002. Its co-authors and the originating proposer of FG-TIDA/themes#1
-are invited to co-sign this proposal; names are added only with each person's agreement.
+Anton Sokolov wrote this proposal and is the editor of FG-TIDA-INCUBATION-002. Xinghua Zhao, a co-author of that item,
+co-signs it. Its other co-authors and the originating proposer of FG-TIDA/themes#1 are invited to co-sign; names are
+added only with each person's agreement.
 
 Keywords
 --------

@@ -6,9 +6,9 @@ master_doc = 'index'
 exclude_patterns = []
 pygments_style = 'colorful'
 project = 'AAR-HOME'
-release = '0.1'
+release = '0.2'
 html_title = "AAR-HOME"
-author = 'Anton Sokolov'
+author = 'Anton Sokolov, Xinghua Zhao'
 
 numfig = True
 
@@ -24,7 +24,7 @@ latex_documents = [
 cover_title    = 'AAR-HOME'
 cover_series   = 'FG-TIDA contribution to the second meeting'
 cover_subject  = 'A Home for Records and Accountability After an Agent Has Acted'
-cover_subtitle = 'Proposal for the decision left open in Paris, draft 0.1'
+cover_subtitle = 'Proposal for the decision left open in Paris, draft 0.2'
 
 extensions = ['sphinxcontrib.httpdomain','sphinxcontrib.plantuml','sphinxcontrib.openapi', 'sphinx_copybutton']
 # PlantUML command. On CI (GitHub Actions / Read the Docs) the `plantuml` package
@@ -181,7 +181,7 @@ latex_elements = {
 %% Neutralise sphinxmanual.cls's TOC page-numbering swaps so they don't fight
 %% our \osiafrontmatter / \osiamainmatter macros. Also override \@title /
 %% \release here (after Sphinx writes them from project / release in conf.py)
-%% so the running header reads "FG-TIDA, Release AAR-HOME 0.1" in the PDF only,
+%% so the running header reads "FG-TIDA, Release AAR-HOME 0.2" in the PDF only,
 %% without touching the HTML.
 \AtBeginDocument{%
   \renewcommand{\sphinxtableofcontents}{%
@@ -192,7 +192,7 @@ latex_elements = {
     \if@openright\cleardoublepage\else\clearpage\fi
   }%
   \title{FG-TIDA}%
-  \release{AAR-HOME 0.1}%
+  \release{AAR-HOME 0.2}%
 }
 
 %% Hide the next \chapter heading. Used to suppress the "Overview" chapter
