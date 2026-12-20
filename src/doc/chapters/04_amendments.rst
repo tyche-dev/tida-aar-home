@@ -41,5 +41,8 @@ WG2 could replace it with 1 line in its list of deliverables:
 In both cases
 -------------
 
-The group appoints its own editor; the editor of FG-TIDA-INCUBATION-002 is available. The group that does not
-receive the work may then wish to point its reference to "FG-TIDA/themes#1" at the receiving group.
+The group appoints its own editor; the editor of FG-TIDA-INCUBATION-002 is available. From 13 January 2027, Oleh
+Vasylenko, the originating proposer of FG-TIDA/themes#1, is available to review D1 in writing and is open to
+co-editing it, subject to a separate agreement on the scope of that participation and on a working format entirely in
+writing, through pull requests, issues and the mailing list. The group that does not receive the work may then wish
+to point its reference to "FG-TIDA/themes#1" at the receiving group.

@@ -4,7 +4,7 @@
 Annex A: starting draft of a charter (text A)
 =============================================
 
-This is a starting draft, version 0.1, in the section order of the FG-TIDA working group charter template. If the
+This is a starting draft, version 0.2, in the section order of the FG-TIDA working group charter template. If the
 plenary adopts text A, the proponents rework it with the chair and co-chair and submit it to the Co-Chairs before
 the third meeting.
 
@@ -25,14 +25,16 @@ Group information
       - To be appointed, on a call by the Co-Chairs. No person is named here before agreeing to serve
     * - Editor(s) of the main deliverables
       - To be agreed by the group. The editor of FG-TIDA-INCUBATION-002, Anton Sokolov (Tyche Institute MTÜ), is
-        available for D1
+        available for D1. From 13 January 2027, Oleh Vasylenko (Management Company Elixir LLC) is available to review
+        D1 in writing and is open to co-editing it, subject to a separate agreement on the scope of that participation
+        and on a working format entirely in writing, through pull requests, issues and the mailing list
     * - Mailing list
       - To be assigned by the FG-TIDA Secretariat
     * - Repository and issue tracker
       - To be created if the group is formed. Until then the base text stays in the repository it was submitted
         from, https://github.com/tyche-dev/tida-aar-req, and the discussion on https://github.com/FG-TIDA/themes/issues/1
     * - Charter status and version
-      - Starting draft, version 0.1
+      - Starting draft, version 0.2
 
 Background and problem statement
 --------------------------------
@@ -125,7 +127,12 @@ Coordination, dependencies and liaisons
       - Records of what the control plane changed and when; a reference to the provenance of authority.
     * - ITU-T Study Group 17
       - The work complements SG17 work without duplicating it; questions of overlap go to the FG-TIDA Co-Chairs and
-        the SG17 Chair, under clause 2 of the Terms of Reference.
+        the SG17 Chair, under clause 2 of the Terms of Reference. The group sets requirements on what an action-time
+        record must be able to carry; for the accountability manifest, intent verification and accountability-chain
+        integrity, it refers to the work of Question 16/17 on XSTR.aam and does not duplicate it. In developing D1,
+        the group also takes into account the proposals on XSTR.aam submitted to Question 16/17 (SG17-C801 and
+        SG17-C901) on the verification of decision records in the context of the manifest and on matching those
+        records with evidence of the external outcome of the action.
     * - Bodies that specify formats
       - Encodings and profiles for carried claims are specified elsewhere. The group follows that work and assigns no
         body exclusive responsibility for future formats.
@@ -157,3 +164,7 @@ Revision history
       - 19 December 2026
       - Starting draft, built from the charter drafted for theme 1 in the themes repository (pull request 46,
         version 0.5) and from FG-TIDA-INCUBATION-002.
+    * - 0.2
+      - 21 December 2026
+      - Two coordination sentences on SG17 Question 16/17 and XSTR.aam, and an offer to review D1; proposed by Oleh
+        Vasylenko.

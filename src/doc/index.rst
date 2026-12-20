@@ -55,6 +55,11 @@ History
       - —
       - TIDA
       - Incubation (proposed)
+    * - 0.3
+      - Second co-signer added, who also prefers text A; SG17 coordination and an offer to review D1 in the annexes
+      - —
+      - TIDA
+      - Incubation (proposed)
 
 To access this Document as a PDF, open the published documentation site in your web
 browser and click the PDF download link, or navigate directly to
@@ -76,10 +81,13 @@ Authors
     * - Xinghua Zhao (co-signer)
       - Independent expert
       - GitHub @zhaoxinghua09-cell
+    * - Oleh Vasylenko (co-signer; originating proposer of FG-TIDA/themes#1)
+      - Management Company Elixir LLC, Ukraine
+      - GitHub @OlehVasylenko2000
 
 Anton Sokolov wrote this proposal and is the editor of FG-TIDA-INCUBATION-002. Xinghua Zhao, a co-author of that item,
-co-signs it. Its other co-authors and the originating proposer of FG-TIDA/themes#1 are invited to co-sign; names are
-added only with each person's agreement.
+and Oleh Vasylenko, the originating proposer of FG-TIDA/themes#1, co-sign it. The other co-authors of that item are
+invited to co-sign; names are added only with each person's agreement.
 
 Keywords
 --------
