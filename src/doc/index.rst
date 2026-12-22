@@ -60,6 +60,11 @@ History
       - —
       - TIDA
       - Incubation (proposed)
+    * - 0.4
+      - Third co-signer added, with no firm preference among the 3 texts; the SG17 coordination sentence also in Annex B
+      - —
+      - TIDA
+      - Incubation (proposed)
 
 To access this Document as a PDF, open the published documentation site in your web
 browser and click the PDF download link, or navigate directly to
@@ -84,10 +89,13 @@ Authors
     * - Oleh Vasylenko (co-signer; originating proposer of FG-TIDA/themes#1)
       - Management Company Elixir LLC, Ukraine
       - GitHub @OlehVasylenko2000
+    * - Michael Barbosa (co-signer; contributor to FG-TIDA-INCUBATION-002, open question 12)
+      - DEUSPROOF (REDGROUND BLOCKCHAIN LLC)
+      - GitHub @Abracadabrastartup
 
 Anton Sokolov wrote this proposal and is the editor of FG-TIDA-INCUBATION-002. Xinghua Zhao, a co-author of that item,
-and Oleh Vasylenko, the originating proposer of FG-TIDA/themes#1, co-sign it. The other co-authors of that item are
-invited to co-sign; names are added only with each person's agreement.
+Oleh Vasylenko, the originating proposer of FG-TIDA/themes#1, and Michael Barbosa, a contributor to that item, co-sign
+it. The other co-authors of that item are invited to co-sign; names are added only with each person's agreement.
 
 Keywords
 --------

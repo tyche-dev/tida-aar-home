@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4 — 22 December 2026
+
+Co-signed by Michael Barbosa, DEUSPROOF (REDGROUND BLOCKCHAIN LLC), a contributor to FG-TIDA-INCUBATION-002 (agreement:
+FG-TIDA/themes#46, 21 December 2026). Section 2.5 records that Michael Barbosa supports the request with the same base text and
+has no firm preference among the 3 texts. Annex B: the "In both cases" paragraph gains the sentence on Question 16/17
+and XSTR.aam that the SG17 row of Annex A carries since 0.3, so that the coordination with SG17 carries over to
+whichever group receives the work; proposed by Oleh Vasylenko (FG-TIDA/themes#46, 21 December 2026). The draft
+decision texts are unchanged.
+
 ## 0.3 — 21 December 2026
 
 Co-signed by Oleh Vasylenko, Management Company Elixir LLC (Ukraine), the originating proposer of FG-TIDA/themes#1

@@ -45,4 +45,8 @@ The group appoints its own editor; the editor of FG-TIDA-INCUBATION-002 is avail
 Vasylenko, the originating proposer of FG-TIDA/themes#1, is available to review D1 in writing and is open to
 co-editing it, subject to a separate agreement on the scope of that participation and on a working format entirely in
 writing, through pull requests, issues and the mailing list. The group that does not receive the work may then wish
-to point its reference to "FG-TIDA/themes#1" at the receiving group.
+to point its reference to "FG-TIDA/themes#1" at the receiving group. For the accountability manifest, intent
+verification and accountability-chain integrity, the receiving group refers to the work of Question 16/17 on XSTR.aam
+and does not duplicate it; in developing D1, it also takes into account the proposals on XSTR.aam submitted to
+Question 16/17 (SG17-C801 and SG17-C901) on the verification of decision records in the context of the manifest and
+on matching those records with evidence of the external outcome of the action.

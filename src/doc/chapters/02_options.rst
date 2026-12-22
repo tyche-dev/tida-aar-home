@@ -57,14 +57,16 @@ agrees.
 
 This preference is the editor's. Oleh Vasylenko, the originating proposer of FG-TIDA/themes#1, also prefers text A.
 Xinghua Zhao supports the request for a decision, with FG-TIDA-INCUBATION-002 as the base text, and has no firm
+preference among the 3 texts. Michael Barbosa supports the request with the same base text and also has no firm
 preference among the 3 texts.
 
 The WG2 co-chairs and the WG8 proponents have not been consulted. :ref:`Annex B <chapter-amendments>` is offered to them as
 wording they can accept, change or decline.
 
 This contribution is submitted by the editor of FG-TIDA-INCUBATION-002 and co-signed by Xinghua Zhao, a co-author of
-that item, and by Oleh Vasylenko, the originating proposer of FG-TIDA/themes#1. The other co-authors of that item are
-invited to co-sign; names are added only with each person's agreement.
+that item, by Oleh Vasylenko, the originating proposer of FG-TIDA/themes#1, and by Michael Barbosa, a contributor to
+that item. The other co-authors of that item are invited to co-sign; names are added only with each person's
+agreement.
 
 .. _section-timetable:
 
